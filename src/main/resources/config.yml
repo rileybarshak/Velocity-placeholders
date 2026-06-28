@@ -1,0 +1,8 @@
+#List all servers below with the exact keys from [Servers] in velocity.toml
+servers:
+  #- lobby
+  #- smp
+  #- kitpvp
+
+
+update-interval-seconds: 2
